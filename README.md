@@ -10,11 +10,12 @@ This is my space to showcase projects in **finance, data analysis, and automatio
 - Financial simulations and budgeting models  
 - Python scripts focused on **optimization and data analysis**  
 
-## ⚙️ Tools I use
+## ⚙️ Tools & Playground
 - **Excel:** pivot tables, Solver, complex formulas  
-- **Python:** pandas, numpy, matplotlib, basic automation  
+- **Python:** pandas, numpy, matplotlib, automation experiments  
 - **SQL:** queries, joins, filters, subqueries  
-- **Power BI:** dashboards, data loading, interactive visualizations  
-- **GitHub & Markdown:** documentation and version control  
+- **Power BI:** dashboards, interactive visualizations, storytelling  
+- **GitHub & Markdown:** documenting ideas and version control  
 
-This portfolio is constantly growing as I learn and develop new projects. Feel free to explore, comment, or give feedback!  
+This portfolio is a living lab where I combine curiosity, coding, and finance.  
+Dive in, explore, and share your thoughts—feedback fuels the next project! 🚀
